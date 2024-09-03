@@ -5,3 +5,13 @@ Ich habe mir überlegt, was ich für eine Seite machen könnte, und da fiel mir 
 <img src="https://github.com/user-attachments/assets/c995aa73-ef00-45f4-b683-38d6f8313674" alt="Rettungsgeräte" width="33%">
 <img src="https://github.com/user-attachments/assets/41303543-65a8-4789-8152-1f7708f8e160" alt="Rettungsgriffe" width="33%">
 
+
+# 21. August
+Ich habe bei SLRG Schweiz nach Material zu diesen Themen angefragt und sie haben mir ein Paar Heftchen zugeschickt.
+
+<img src="https://github.com/user-attachments/assets/ac090030-8b7e-4a49-a2a9-35bcf886ffbf" alt="BildBücher" width="33%">
+
+Diese hab ich dann eingescannt als PDF gespeichert
+
+
+
