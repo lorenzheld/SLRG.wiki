@@ -13,5 +13,10 @@ Ich habe bei SLRG Schweiz nach Material zu diesen Themen angefragt und sie haben
 
 Diese hab ich dann eingescannt als PDF gespeichert
 
+# 17. September
+
+Ich habe heute die Navbar bei den rettungsgeräten gemacht:
+![image](https://github.com/user-attachments/assets/5b86ca9a-751c-4b24-b740-16b5ace55c16)
+
 
 
