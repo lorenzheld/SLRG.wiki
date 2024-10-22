@@ -15,7 +15,8 @@ Diese hab ich dann eingescannt als PDF gespeichert
 
 # 17. September
 
-Ich habe heute die Navbar bei den rettungsgeräten erstellt aber noch nicht designet:
+Ich habe heute die Navbar bei den rettungsgeräten erstellt aber noch nicht designet.
+Dann habe ich noch die Planung überarbeitet.
 
 # 22. Oktober
 
