@@ -50,8 +50,8 @@ Für die Bildergalerie plane ich, einen Slider zu integrieren, ähnlich wie auf 
 
 - [Slider Beispiel](https://lorenzheld.github.io/HeldZoo/)
 
-Falls ich eine größere Anzahl an Bildern zeigen möchte, werde ich eine Galerie ähnlich dieser umsetzen:
+Falls ich eine grössere Anzahl an Bildern zeigen möchte, werde ich eine Galerie ähnlich dieser umsetzen:
 
 - [Galerie Beispiel](https://lorenzheld.github.io/HeldZoo/Galerie.html)
 
-Der Slider ermöglicht eine elegante Darstellung der Bilder, während die Galerie mehr Raum für die Präsentation bietet und dem Nutzer erlaubt, durch eine größere Menge an Bildern zu navigieren.
+Der Slider ermöglicht eine elegante Darstellung der Bilder, während die Galerie mehr Raum für die Präsentation bietet und dem Nutzer erlaubt, durch eine grössere Menge an Bildern zu navigieren.
