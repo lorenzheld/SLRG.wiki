@@ -15,7 +15,7 @@ Diese hab ich dann eingescannt als PDF gespeichert
 
 # 17. September
 
-Ich habe heute die Navbar bei den rettungsgeräten gemacht:
+Ich habe heute die Navbar bei den rettungsgeräten erstellt aber noch nicht designet:
 ![image](https://github.com/user-attachments/assets/5b86ca9a-751c-4b24-b740-16b5ace55c16)
 
 # 22. Oktober
