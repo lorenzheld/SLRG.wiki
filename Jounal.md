@@ -18,5 +18,11 @@ Diese hab ich dann eingescannt als PDF gespeichert
 Ich habe heute die Navbar bei den rettungsgeräten gemacht:
 ![image](https://github.com/user-attachments/assets/5b86ca9a-751c-4b24-b740-16b5ace55c16)
 
+# 22. Oktober
+
+Heute habe ich mit css die Webseitendarstellung viel schöner gemacht als es vorher war.
+![image](https://github.com/user-attachments/assets/cbfb4e13-24cb-4287-b2a9-fd701ad382bb)
+
+
 
 
