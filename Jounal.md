@@ -29,4 +29,7 @@ Heute habe ich das Design der Webseite stark verbessert, indem ich CSS eingesetz
 ![Neue Webseite](https://github.com/user-attachments/assets/cbfb4e13-24cb-4287-b2a9-fd701ad382bb)
 
 
+[2024-08-26 17-41.pdf](https://github.com/user-attachments/files/17548390/2024-08-26.17-41.pdf)
+
+
 
