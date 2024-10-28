@@ -40,7 +40,7 @@ Im Video werde ich im See schwimmen gehen, welcher dann etwa bei 10 Grad C ist. 
 | 3     | Das Bild wechselt zu einem Interview, in dem ich erkläre, warum ich dieses Erlebnis suche. Ich erzähle von der Verbindung zur Natur und dem persönlichen Antrieb, mich selbst herauszufordern. ![Szene 3](https://github.com/user-attachments/assets/5c301a05-fe43-4589-969f-dbf367682057) |
 | 4     | Die Kamera zeigt, wie ich langsam ins Wasser gehe und schließlich losschwimme, um das Gefühl der Freiheit und des Eintauchens in die Natur zu vermitteln. |
 | 5     | Ein Moment der Erleichterung und Zufriedenheit, als ich aus dem Wasser steige und die Erfahrung sichtlich auf mich wirken lasse. ![Szene 5](https://github.com/user-attachments/assets/0389638f-25df-405e-89f8-5df971185c81) |
-| 6     | Im abschließenden Interview reflektiere ich über das Erlebnis und erzähle, warum es eine besondere, bereichernde Erfahrung für mich war. |
+| 6     | Im abschliessenden Interview reflektiere ich über das Erlebnis und erzähle, warum es eine besondere, bereichernde Erfahrung für mich war. |
 
 ## Bildergalerie Planung
 
