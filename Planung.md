@@ -36,16 +36,16 @@ Im Video werde ich im See schwimmen gehen, welcher dann etwa bei 10 Grad C ist. 
 
 | Szene | Inhalt                                                                 |
 |-------|------------------------------------------------------------------------|
-| 1     | Der See wird gezeigt, eine ruhige Umgebung als Einstieg                |
-![image](https://github.com/user-attachments/assets/946f0d7f-7871-45f8-8fd6-95d9e0125bb1)
+| 1     | Der See wird gezeigt, eine ruhige Umgebung als Einstieg             ![image](https://github.com/user-attachments/assets/946f0d7f-7871-45f8-8fd6-95d9e0125bb1)   |
+
 
 | 2     | Ich stehe am Ufer und schaue auf den See, um die Handlung einzuleiten  |
-| 3     | Cut, Interview mit mir warum ich so das Mache |
-![image](https://github.com/user-attachments/assets/5c301a05-fe43-4589-969f-dbf367682057)
+| 3     | Cut, Interview mit mir warum ich so das Mache ![image](https://github.com/user-attachments/assets/5c301a05-fe43-4589-969f-dbf367682057) |
+
 | 4     | Dann gehe ich ins Wasser, schwimme los direkt in den See |
-| 5     | Ich komme aus dem Wasser wieder raus
+| 5     | Ich komme aus dem Wasser wieder raus ![image](https://github.com/user-attachments/assets/0389638f-25df-405e-89f8-5df971185c81) |
 ![image](https://github.com/user-attachments/assets/0389638f-25df-405e-89f8-5df971185c81)
-| 6     | Nochmal Interview, ich sage dass es ein sehr gutes Erlebnis war
+| 6     | Nochmal Interview, ich sage dass es ein sehr gutes Erlebnis war |
 ---
 
 ## Bildergalerie Planung
