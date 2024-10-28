@@ -14,6 +14,10 @@ Ich habe bei der SLRG Schweiz Material zu Rettungsgriffen, -mitteln und -methode
 
 ![Broschüren](https://github.com/user-attachments/assets/ac090030-8b7e-4a49-a2a9-35bcf886ffbf)  
 
+[2024-08-26 17-41.pdf](https://github.com/user-attachments/files/17548390/2024-08-26.17-41.pdf)
+
+
+
 ---
 
 ## 24. September 2024
@@ -28,8 +32,6 @@ Heute habe ich das Design der Webseite stark verbessert, indem ich CSS eingesetz
 
 ![Neue Webseite](https://github.com/user-attachments/assets/cbfb4e13-24cb-4287-b2a9-fd701ad382bb)
 
-
-[2024-08-26 17-41.pdf](https://github.com/user-attachments/files/17548390/2024-08-26.17-41.pdf)
 
 
 
