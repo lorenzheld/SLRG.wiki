@@ -27,3 +27,6 @@ Heute habe ich die Navigation für die „Rettungsgeräte“-Seite erstellt. Das
 Heute habe ich das Design der Webseite stark verbessert, indem ich CSS eingesetzt habe. Die Darstellung ist jetzt deutlich ansprechender und benutzerfreundlicher gestaltet.
 
 ![Neue Webseite](https://github.com/user-attachments/assets/cbfb4e13-24cb-4287-b2a9-fd701ad382bb)
+
+
+
