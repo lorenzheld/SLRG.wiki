@@ -33,5 +33,52 @@ Heute habe ich das Design der Webseite stark verbessert, indem ich CSS eingesetz
 ![Neue Webseite](https://github.com/user-attachments/assets/cbfb4e13-24cb-4287-b2a9-fd701ad382bb)
 
 
+---
+
+## 29. Oktober 2024
+** Heute mussten wir die Planung abgeben
+
+---
+
+## 5. November
+** Ich habe eine hover animation gemacht, die macht, dass wenn ich über einen Button fahre dass er dann ein wenig grau wird
+
+---
+
+## 12. November
+** Ich habe den Text und die Bilder aus dem PDF extrahiert und auf die Webseite getan.
+
+---
+
+## 26. November
+** Ich habe die Bilder und Text noch schön angeordnet mit CSS
+
+---
+
+## 3. Dezember
+** Ich habe das Video gemacht.
+
+---
+
+## 10. Dezember
+** Ich habe das Video geschnitten
+
+---
+
+## 7. Januar 2025
+** Ich habe noch finale fixes gemacht und dann war ich fertig
+
+---
+
+## 14. Januar 2025
+** Ich habe das Journal geführt
+
+---
+
+## 21. Januar 2025 
+** Abgabe der Website
+
+
+
 
 
